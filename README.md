@@ -1,4 +1,5 @@
 # Opis projektu
+
 Naszym celem jest stworzenie gry internetowej RPG, której formuła ma wyglądać następująco:
 1. Na samym początku gracz musi dokonać wyboru klasy postaci.
 1. Każda z klas będzie oferowała unikalne zdolności.
@@ -9,7 +10,9 @@ rozmowa, walka), zbierania przedmiotów.
 walki, obrony lub zwiększenia danego atrybutu).
 1. Wraz z pokonywaniem kolejnych przeszkód gracz będzie zdobywał doświadczenie rozwijając poszczególne atrybuty.
 
+
 # Założenia
+
 * Game - klasa obsługująca działanie całej gry. Zapewnia połączenie z bazą
 danych, przechowujcą wszystkie obiekty w grze.  
 * GameManager - klasa w której przechowywany jest aktualny stan gry,
