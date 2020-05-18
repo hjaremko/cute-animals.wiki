@@ -4,7 +4,7 @@ Każda z klas będzie oferowała unikalne zdolności. Gracz pokonuje kolejne lok
 rozmowa, walka), zbierania przedmiotów. Na każdym etapie gry istnieją różne możliwości dalszego przebiegu rozgrywki. Zebrane przedmioty gracz będzie
 mógł wykorzystać w dalszym przebiegu gry (w zależności od przedmiotu do
 walki, obrony lub zwiększenia danego atrybutu). Wraz z pokonywaniem kolejnych przeszkód gracz będzie zdobywał doświadczenie rozwijając poszczególne
-atrybuty.
+atrybuty.  
 **2 Założenia**  
 • Game - klasa obsługująca działanie całej gry. Zapewnia połączenie z bazą
 danych, przechowujcą wszystkie obiekty w grze.
