@@ -11,7 +11,7 @@ walki, obrony lub zwiększenia danego atrybutu).
 1. Wraz z pokonywaniem kolejnych przeszkód gracz będzie zdobywał doświadczenie rozwijając poszczególne atrybuty.
 
 
-# Założenia
+# Interfejsy
 
 * Game - klasa obsługująca działanie całej gry. Zapewnia połączenie z bazą
 danych, przechowujcą wszystkie obiekty w grze.  
