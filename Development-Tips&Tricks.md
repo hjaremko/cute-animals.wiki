@@ -12,3 +12,7 @@ One should write java docs according to [official guide](https://www.oracle.com/
 # Repositories - using database
 
 * https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.query-methods
+
+# Spring
+
+* https://dzone.com/articles/5-spring-annotations-every-java-developer-should-k
