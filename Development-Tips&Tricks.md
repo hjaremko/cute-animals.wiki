@@ -1,3 +1,6 @@
+# Java
+Your new best friend [JavaDocs](https://docs.oracle.com/en/java/javase/11/docs/api/).
+
 # Documentation
 
 One should write java docs according to [official guide](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html).
