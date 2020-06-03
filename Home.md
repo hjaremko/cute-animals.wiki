@@ -27,3 +27,6 @@ ataku itp).
 * ILocation - interfejs udostępniający metody opisujące lokację (dostępne
 akcje, przedmioty, NPC itp)  
 * IItem - interfejs udostępniający metody opisujące przedmioty.  
+
+# Przepływ gry
+![Flow](https://i.imgur.com/bPWGA21.png)
