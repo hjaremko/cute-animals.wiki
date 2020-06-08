@@ -29,4 +29,4 @@ akcje, przedmioty, NPC itp)
 * IItem - interfejs udostępniający metody opisujące przedmioty.  
 
 # Przepływ gry
-![Flow](https://i.imgur.com/bPWGA21.png)
+![Flow](https://i.imgur.com/0XLd6VZ.png)
